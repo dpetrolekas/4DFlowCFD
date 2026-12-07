@@ -1,0 +1,11 @@
+# required
+numpy
+scipy
+matplotlib
+h5py
+pydicom
+scikit-image      # Script C (centreline skeleton)
+# optional (faster .vtp/.vtu reading, 3D html view in roi_flow_waveform.py)
+# pyvista
+# meshio
+# plotly
