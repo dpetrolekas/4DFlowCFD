@@ -333,6 +333,7 @@ Part 3: CFD results in 4D-array form (right) compared with the in vivo 4D Flow M
 - **Plausible pressures.** The calibration fits each outlet to its 1D pressure, so check those pressures first: realistic levels and shape, and close to the patient's cuff pressure when available.
 - **Convergence.** Calibrate on a converged pressure cycle. Compare the CFD only on a converged cycle (flows and pressures repeating).
 - **Rigid walls.** If the 3D model has rigid walls, it has no wall compliance, unlike the 1D model or the real aorta. Keep this in mind when comparing pressures and waveforms.
+- **CFD software.** The workflow is designed mainly for SimVascular and CRIMSON: it reads their cap files (.vtp), volume results (.vtu) and image files (.vti + .hdr), writes their inlet format (bct) and follows their                          conventions (units in cm, flow positive out of the model, RCR order Rp, C, Rd). Other CFD packages (e.g. ANSYS Fluent, OpenFOAM, COMSOL) may use other file formats, units, sign conventions or boundary-                     condition inputs, so their results may need converting first, and some steps may not work without changes.
 
 ---
 
